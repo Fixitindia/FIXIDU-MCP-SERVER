@@ -79,6 +79,7 @@ This uses the same universal stdio-bridge pattern as Claude's manual config abov
 | `browse_service` | Items or sub-categories within a category |
 | `search_services` | Keyword search across the full catalog |
 | `get_service_price` | Full price/detail for one item: price, duration, rating, inclusions/exclusions/FAQs |
+| `get_app_download_link` | Fixidu app link (Android/iOS) — booking, payment, and account access all require the app |
 
 ## Example prompts
 
