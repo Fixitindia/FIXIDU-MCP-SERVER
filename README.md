@@ -43,6 +43,16 @@ Add to `claude_desktop_config.json`:
 
 Settings → Connectors → Add custom connector → URL: `https://mcp.fixidu.com/mcp` → Authentication: **None**. (Requires a ChatGPT plan with custom connectors enabled.)
 
+## Install on Codex (OpenAI Codex CLI)
+
+Add to `~/.codex/config.toml`:
+```toml
+[mcp_servers.fixidu]
+command = "npx"
+args = ["mcp-remote", "https://mcp.fixidu.com/mcp"]
+```
+This uses the same universal stdio-bridge pattern as Claude's manual config above, which works regardless of whether your Codex version natively understands remote/Streamable HTTP servers yet. If your version does support a direct URL, check `codex mcp --help` or current docs — that syntax has moved between versions.
+
 ## Install in VS Code
 
 **One-click:**
